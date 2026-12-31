@@ -6,6 +6,6 @@
 <circle cx="41" cy="19" r="6" fill="#d9a53a"/>
 <circle cx="61" cy="19" r="6" fill="#57ab5a"/>
 <text x="85" y="24" fill="#9aa7b5" font-size="15">~/projects</text>
-<rect x=".5" y=".5" width="855" height="408" rx="6" fill="none" stroke="#30363d"/>
+<rect x="0.5" y="0.5" width="855" height="408" fill="none" rx="6" stroke="#30363d"/>
 <text x="23" y="75" fill="#c9d1d9" font-size="19"><tspan fill="#78c878" font-weight="700">luca@linux</tspan>:<tspan fill="#6cb0f0" font-weight="700">~</tspan>$ projects --current</text>
 </svg>

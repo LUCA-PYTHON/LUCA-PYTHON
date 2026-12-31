@@ -8,7 +8,7 @@
 
 <p><img src="assets/tech-stack.svg" width="856" align="top" alt="Rust, Python, C, Linux, GCC, Docker, HTML5, CSS3, React, Flask, MySQL"></p>
 
-<p><img src="assets/github-stats.svg" width="856" align="top" alt="Python 49%, Rust 27%, C 24%, 391 commits, 75 active days, 23 days best streak"></p>
+<p><img src="assets/github-stats.svg" width="856" align="top" alt="Languages and commit activity"></p>
 
 <p>
 <a href="https://discord.gg/8YfTdvt5hQ"><img src="assets/discord.svg" height="43" alt="Discord"></a>&nbsp;
