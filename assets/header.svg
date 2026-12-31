@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="239" viewBox="0 0 856 239" role="img" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<title>Luca, Rust + Python, Linux, NexoryDev</title>
+<rect x="0.5" y="0.5" width="855" height="238" fill="#11161d" rx="6"/>
+<path d="M.5 37V6.5a6 6 0 0 1 6-6h843a6 6 0 0 1 6 6V37z" fill="#1b222c"/>
+<circle cx="21" cy="19" r="6" fill="#e5534b"/>
+<circle cx="41" cy="19" r="6" fill="#d9a53a"/>
+<circle cx="61" cy="19" r="6" fill="#57ab5a"/>
+<text x="85" y="24" fill="#9aa7b5" font-size="15">luca@linux: ~</text>
+<rect x=".5" y=".5" width="855" height="238" rx="6" fill="none" stroke="#30363d"/>
+<text x="23" y="75" fill="#c9d1d9" font-size="19"><tspan fill="#78c878" font-weight="700">luca@linux</tspan>:<tspan fill="#6cb0f0" font-weight="700">~</tspan>$ fastfetch</text>
+<path d="M23 98h14v88h42v22H23zM93 98h14v88h28V98h14v110H93zM163 98h56v22h-42v66h42v22h-56zM233 98h56v110h-14v-44h-28v44h-14zM247 120v22h28v-22z" transform="translate(4 4)" fill="#a9522a" fill-rule="evenodd"/>
+<path d="M23 98h14v88h42v22H23zM93 98h14v88h28V98h14v110H93zM163 98h56v22h-42v66h42v22h-56zM233 98h56v110h-14v-44h-28v44h-14zM247 120v22h28v-22z" fill="#f08040" fill-rule="evenodd"/>
+<text x="357" y="121" fill="#6cb0f0" font-size="19" font-weight="700">Name</text>
+<text x="487" y="121" fill="#e6edf3" font-size="19">Luca</text>
+<text x="357" y="149.4" fill="#6cb0f0" font-size="19" font-weight="700">Focus</text>
+<text x="487" y="149.4" fill="#e6edf3" font-size="19"><tspan fill="#f08040" font-weight="700">Rust</tspan> + <tspan fill="#ffd43b" font-weight="700">Python</tspan></text>
+<text x="357" y="177.8" fill="#6cb0f0" font-size="19" font-weight="700">Platform</text>
+<text x="487" y="177.8" fill="#e6edf3" font-size="19">Linux</text>
+<text x="357" y="206.2" fill="#6cb0f0" font-size="19" font-weight="700">Team</text>
+<text x="487" y="206.2" fill="#e6edf3" font-size="19">NexoryDev</text>
+</svg>
