@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="856" height="396" viewBox="0 0 856 396" role="img" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
-<title>324 commits, 61 active days, 23 days, best streak</title>
+<title>325 commits, 61 active days, 23 days, best streak</title>
 <rect x="0.5" y="0.5" width="855" height="395" fill="#11161d" rx="6"/>
 <path d="M.5 37V6.5a6 6 0 0 1 6-6h843a6 6 0 0 1 6 6V37z" fill="#1b222c"/>
 <circle cx="21" cy="19" r="6" fill="#e5534b"/>
@@ -10,14 +10,14 @@
 <text x="23" y="76" fill="#c9d1d9" font-size="19"><tspan fill="#78c878" font-weight="700">luca@linux</tspan>:<tspan fill="#6cb0f0" font-weight="700">~</tspan>$ htop --languages</text>
 <text x="23" y="119" fill="#e6edf3" font-size="19">Python</text>
 <text x="123" y="119" fill="#57606a" font-size="19">[</text>
-<rect x="140" y="104" width="299.88" height="16" fill="#4b8bbe"/>
+<rect x="140" y="104" width="306" height="16" fill="#4b8bbe"/>
 <text x="768" y="119" fill="#57606a" font-size="19" text-anchor="end">]</text>
-<text x="833" y="119" fill="#e6edf3" font-size="19" text-anchor="end">49%</text>
+<text x="833" y="119" fill="#e6edf3" font-size="19" text-anchor="end">50%</text>
 <text x="23" y="152.5" fill="#e6edf3" font-size="19">Rust</text>
 <text x="123" y="152.5" fill="#57606a" font-size="19">[</text>
-<rect x="140" y="137.5" width="171.36" height="16" fill="#f08040"/>
+<rect x="140" y="137.5" width="165.24" height="16" fill="#f08040"/>
 <text x="768" y="152.5" fill="#57606a" font-size="19" text-anchor="end">]</text>
-<text x="833" y="152.5" fill="#e6edf3" font-size="19" text-anchor="end">28%</text>
+<text x="833" y="152.5" fill="#e6edf3" font-size="19" text-anchor="end">27%</text>
 <text x="23" y="186" fill="#e6edf3" font-size="19">C</text>
 <text x="123" y="186" fill="#57606a" font-size="19">[</text>
 <rect x="140" y="171" width="140.76" height="16" fill="#7f8ea0"/>
@@ -230,8 +230,8 @@
 <rect x="516" y="257" width="13" height="13" fill="#1f2630" rx="2"/>
 <rect x="516" y="274" width="13" height="13" fill="#1f2630" rx="2"/>
 <rect x="516" y="291" width="13" height="13" fill="#5b3420" rx="2"/>
-<rect x="516" y="308" width="13" height="13" fill="#5b3420" rx="2"/>
-<text x="559" y="290" fill="#8b949e" font-size="15"><tspan fill="#f08040" font-size="21" font-weight="700">324</tspan> commits</text>
+<rect x="516" y="308" width="13" height="13" fill="#93502a" rx="2"/>
+<text x="559" y="290" fill="#8b949e" font-size="15"><tspan fill="#f08040" font-size="21" font-weight="700">325</tspan> commits</text>
 <text x="559" y="321.5" fill="#8b949e" font-size="15"><tspan fill="#f08040" font-size="21" font-weight="700">61</tspan> active days</text>
 <text x="559" y="353" fill="#8b949e" font-size="15"><tspan fill="#f08040" font-size="21" font-weight="700">23</tspan> days, best streak</text>
 </svg>
